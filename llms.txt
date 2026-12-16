@@ -2,6 +2,8 @@
 
 [![gh-pages](https://github.com/NEFSC/NEFSC-Spatial/actions/workflows/pkgdown.yml/badge.svg)](https://github.com/NEFSC/NEFSC-Spatial/actions/workflows/pkgdown.yml)
 [![R-CMD-check](https://github.com/NEFSC/NEFSC-Spatial/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/NEFSC/NEFSC-Spatial/actions/workflows/R-CMD-check.yaml)
+[![MDAT data
+pull](https://github.com/NEFSC/NEFSC-Spatial/actions/workflows/update_mdat_data.yaml/badge.svg)](https://github.com/NEFSC/NEFSC-Spatial/actions/workflows/update_mdat_data.yaml)
 
 A repository of spatial data (vectors) in simple features
 [`sf`](https://r-spatial.github.io/sf/) format.
@@ -9,6 +11,12 @@ A repository of spatial data (vectors) in simple features
 ### Installation
 
     pak::pak("NEFSC/NEFSC-Spatial")
+
+## Maintainer
+
+| [andybeet](https://github.com/andybeet) |
+|----|
+| [![andybeet avatar](https://avatars1.githubusercontent.com/u/22455149?s=100&v=4)](https://github.com/andybeet) |
 
 ### Legal disclaimer
 
