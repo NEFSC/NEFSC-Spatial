@@ -1,4 +1,4 @@
-name: pull data from MDAT data hub
+name: MDAT data pull
 
 on:
   workflow_dispatch:
@@ -40,7 +40,7 @@ jobs:
           sudo apt update
           sudo apt-get install libcurl4-openssl-dev libgit2-dev libudunits2-dev
         shell: bash
-        
+
       - name: Install packages
         run: |
           install.packages(c("remotes","here","httr2","jsonlite","dplyr","glue"))
